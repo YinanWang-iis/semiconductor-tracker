@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "source": "yahoo-chart",
   "sourceNote": "Yahoo Finance chart 非官方公开接口；可能为延迟行情",
   "stocks": [
@@ -494,10 +494,10 @@
         },
         {
           "date": "2026-11-27",
-          "open": 9036.291015625,
-          "high": 9213.638671875,
-          "low": 8789.3056640625,
-          "close": 9186.7060546875,
+          "open": 9036.2900390625,
+          "high": 9213.6396484375,
+          "low": 8789.3095703125,
+          "close": 9186.7099609375,
           "volume": 0
         }
       ],
@@ -997,10 +997,10 @@
         {
           "date": "2026-11-27",
           "open": 26479.970703125,
-          "high": 26757.197265625,
-          "low": 26166.865234375,
-          "close": 26726.388671875,
-          "volume": 1016785000
+          "high": 26757.19921875,
+          "low": 26166.869140625,
+          "close": 26726.390625,
+          "volume": 5545100000
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -3520,10 +3520,10 @@
       "region": "英国/美国",
       "linkNode": "design",
       "yahoo": "ARM",
-      "price": 171.55,
+      "price": 171.57,
       "previousClose": 255.21,
-      "change": -83.66,
-      "changePercent": -32.78,
+      "change": -83.64,
+      "changePercent": -32.77,
       "currency": "USD",
       "exchange": "NMS",
       "marketTime": "2026-11-27T18:00:00.000Z",
@@ -27595,7 +27595,7 @@
       "changePercent": -46.66,
       "currency": "TWD",
       "exchange": "TWO",
-      "marketTime": "2026-11-27T05:30:04.000Z",
+      "marketTime": "2026-11-27T05:30:05.000Z",
       "history": [
         {
           "date": "2026-09-01",
@@ -34611,7 +34611,7 @@
       "changePercent": -28.43,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-11-27T07:00:01.000Z",
+      "marketTime": "2026-11-27T07:00:00.000Z",
       "history": [
         {
           "date": "2026-08-28",
@@ -39120,7 +39120,7 @@
       "changePercent": -39.89,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-11-27T07:00:01.000Z",
+      "marketTime": "2026-11-27T07:00:00.000Z",
       "history": [
         {
           "date": "2026-08-28",
