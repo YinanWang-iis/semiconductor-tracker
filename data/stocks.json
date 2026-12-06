@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "source": "yahoo-chart",
   "sourceNote": "Yahoo Finance chart 非官方公开接口；可能为延迟行情",
   "stocks": [
@@ -494,10 +494,10 @@
         },
         {
           "date": "2026-12-04",
-          "open": 9478.185546875,
-          "high": 9539.642578125,
-          "low": 9278.7841796875,
-          "close": 9362.482421875,
+          "open": 9478.1904296875,
+          "high": 9539.6396484375,
+          "low": 9278.7802734375,
+          "close": 9362.48046875,
           "volume": 0
         }
       ],
@@ -996,11 +996,11 @@
         },
         {
           "date": "2026-12-04",
-          "open": 27119.58203125,
-          "high": 27274.091796875,
-          "low": 26791.53515625,
-          "close": 26895.38671875,
-          "volume": 1654324000
+          "open": 27119.580078125,
+          "high": 27274.08984375,
+          "low": 26791.5390625,
+          "close": 26895.390625,
+          "volume": 8907170000
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -1522,7 +1522,7 @@
       "changePercent": -5.53,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-04T21:00:00.000Z",
+      "marketTime": "2026-12-04T21:00:01.000Z",
       "history": [
         {
           "date": "2026-09-11",
@@ -4528,7 +4528,7 @@
       "changePercent": -3.36,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-04T21:00:00.000Z",
+      "marketTime": "2026-12-04T21:00:01.000Z",
       "history": [
         {
           "date": "2026-09-11",
