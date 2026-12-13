@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "source": "yahoo-chart",
   "sourceNote": "Yahoo Finance chart 非官方公开接口；可能为延迟行情",
   "stocks": [
@@ -30101,7 +30101,7 @@
       "changePercent": -6.66,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-11T07:00:29.000Z",
+      "marketTime": "2026-12-11T07:00:25.000Z",
       "history": [
         {
           "date": "2026-09-11",
@@ -35112,7 +35112,7 @@
       "changePercent": -5.82,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-11T07:00:02.000Z",
+      "marketTime": "2026-12-11T07:00:01.000Z",
       "history": [
         {
           "date": "2026-09-11",
