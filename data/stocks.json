@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "source": "yahoo-chart",
   "sourceNote": "Yahoo Finance chart 非官方公开接口；可能为延迟行情",
   "stocks": [
@@ -16547,22 +16547,14 @@
       "linkNode": "demand",
       "yahoo": "^N225",
       "kind": "index",
-      "price": 60482.35,
+      "price": 61196.82,
       "previousClose": 65018.95,
-      "change": -4536.6,
-      "changePercent": -6.98,
+      "change": -3822.13,
+      "changePercent": -5.88,
       "currency": "JPY",
       "exchange": "OSA",
-      "marketTime": "2026-12-18T06:45:03.000Z",
+      "marketTime": "2026-12-21T00:16:50.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 64681.55078125,
-          "high": 65436.5703125,
-          "low": 64403.8515625,
-          "close": 65018.94921875,
-          "volume": 197700000
-        },
         {
           "date": "2026-09-24",
           "open": 65476.44140625,
@@ -17034,6 +17026,14 @@
           "low": 60168.12890625,
           "close": 60482.3515625,
           "volume": 253300000
+        },
+        {
+          "date": "2026-12-21",
+          "open": 61055.4609375,
+          "high": 61424.671875,
+          "low": 61055.4609375,
+          "close": 61196.8203125,
+          "volume": 0
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -17048,22 +17048,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "8035.T",
-      "price": 8606,
+      "price": 8555,
       "previousClose": 10622,
-      "change": -2016,
-      "changePercent": -18.98,
+      "change": -2067,
+      "changePercent": -19.46,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:48.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 10420,
-          "high": 10720,
-          "low": 10380,
-          "close": 10622,
-          "volume": 20054500
-        },
         {
           "date": "2026-09-24",
           "open": 10822,
@@ -17535,6 +17527,14 @@
           "low": 8569,
           "close": 8606,
           "volume": 23836500
+        },
+        {
+          "date": "2026-12-21",
+          "open": 8625,
+          "high": 8708,
+          "low": 8426,
+          "close": 8555,
+          "volume": 4414600
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -17549,22 +17549,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "6857.T",
-      "price": 29285,
+      "price": 29675,
       "previousClose": 32050,
-      "change": -2765,
-      "changePercent": -8.63,
+      "change": -2375,
+      "changePercent": -7.41,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:53.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 31000,
-          "high": 32630,
-          "low": 30810,
-          "close": 32050,
-          "volume": 10817700
-        },
         {
           "date": "2026-09-24",
           "open": 32750,
@@ -18036,6 +18028,14 @@
           "low": 28510,
           "close": 29285,
           "volume": 25830100
+        },
+        {
+          "date": "2026-12-21",
+          "open": 30290,
+          "high": 30390,
+          "low": 29350,
+          "close": 29675,
+          "volume": 2440700
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -18050,22 +18050,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "6146.T",
-      "price": 46630,
+      "price": 47420,
       "previousClose": 52420,
-      "change": -5790,
-      "changePercent": -11.05,
+      "change": -5000,
+      "changePercent": -9.54,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:52.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 52100,
-          "high": 52560,
-          "low": 51330,
-          "close": 52420,
-          "volume": 1444700
-        },
         {
           "date": "2026-09-24",
           "open": 54000,
@@ -18537,6 +18529,14 @@
           "low": 46630,
           "close": 46630,
           "volume": 2650100
+        },
+        {
+          "date": "2026-12-21",
+          "open": 47490,
+          "high": 47730,
+          "low": 46700,
+          "close": 47420,
+          "volume": 297200
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -18551,22 +18551,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "6920.T",
-      "price": 38260,
+      "price": 39550,
       "previousClose": 39090,
-      "change": -830,
-      "changePercent": -2.12,
+      "change": 460,
+      "changePercent": 1.18,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:52.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 37360,
-          "high": 39790,
-          "low": 37220,
-          "close": 39090,
-          "volume": 4719500
-        },
         {
           "date": "2026-09-24",
           "open": 39600,
@@ -19038,6 +19030,14 @@
           "low": 37770,
           "close": 38260,
           "volume": 6882800
+        },
+        {
+          "date": "2026-12-21",
+          "open": 38960,
+          "high": 39650,
+          "low": 38620,
+          "close": 39550,
+          "volume": 972500
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -19052,22 +19052,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "7735.T",
-      "price": 7897,
+      "price": 7882,
       "previousClose": 12805,
-      "change": -4908,
-      "changePercent": -38.33,
+      "change": -4923,
+      "changePercent": -38.45,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:49.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 12495,
-          "high": 12905,
-          "low": 12440,
-          "close": 12805,
-          "volume": 2275200
-        },
         {
           "date": "2026-09-24",
           "open": 13105,
@@ -19539,6 +19531,14 @@
           "low": 7840,
           "close": 7897,
           "volume": 3332000
+        },
+        {
+          "date": "2026-12-21",
+          "open": 7990,
+          "high": 8030,
+          "low": 7822,
+          "close": 7882,
+          "volume": 316700
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -19553,22 +19553,14 @@
       "region": "日本",
       "linkNode": "design",
       "yahoo": "6723.T",
-      "price": 2659.5,
+      "price": 2443,
       "previousClose": 3309,
-      "change": -649.5,
-      "changePercent": -19.63,
+      "change": -866,
+      "changePercent": -26.17,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:53.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 3238,
-          "high": 3309,
-          "low": 3194,
-          "close": 3309,
-          "volume": 15511700
-        },
         {
           "date": "2026-09-24",
           "open": 3541,
@@ -20040,6 +20032,14 @@
           "low": 2628,
           "close": 2659.5,
           "volume": 41642800
+        },
+        {
+          "date": "2026-12-21",
+          "open": 2409.5,
+          "high": 2488,
+          "low": 2409,
+          "close": 2443,
+          "volume": 5120700
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -20054,22 +20054,14 @@
       "region": "日本",
       "linkNode": "materials",
       "yahoo": "3436.T",
-      "price": 2367,
+      "price": 2345.5,
       "previousClose": 3028,
-      "change": -661,
-      "changePercent": -21.83,
+      "change": -682.5,
+      "changePercent": -22.54,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:52.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 2942,
-          "high": 3057,
-          "low": 2937,
-          "close": 3028,
-          "volume": 11470600
-        },
         {
           "date": "2026-09-24",
           "open": 3072,
@@ -20541,6 +20533,14 @@
           "low": 2347.5,
           "close": 2367,
           "volume": 14049300
+        },
+        {
+          "date": "2026-12-21",
+          "open": 2417,
+          "high": 2432,
+          "low": 2337.5,
+          "close": 2345.5,
+          "volume": 1627700
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -20555,22 +20555,14 @@
       "region": "日本",
       "linkNode": "materials",
       "yahoo": "4063.T",
-      "price": 5638,
+      "price": 5688,
       "previousClose": 5844,
-      "change": -206,
-      "changePercent": -3.52,
+      "change": -156,
+      "changePercent": -2.67,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:51.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 5845,
-          "high": 5858,
-          "low": 5761,
-          "close": 5844,
-          "volume": 8964200
-        },
         {
           "date": "2026-09-24",
           "open": 5795,
@@ -21042,6 +21034,14 @@
           "low": 5618,
           "close": 5638,
           "volume": 5601400
+        },
+        {
+          "date": "2026-12-21",
+          "open": 5686,
+          "high": 5739,
+          "low": 5686,
+          "close": 5688,
+          "volume": 380900
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -21056,22 +21056,14 @@
       "region": "日本",
       "linkNode": "packaging",
       "yahoo": "4062.T",
-      "price": 6027,
+      "price": 6030,
       "previousClose": 9777.5,
-      "change": -3750.5,
-      "changePercent": -38.36,
+      "change": -3747.5,
+      "changePercent": -38.33,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:54.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 9437.5,
-          "high": 9832.5,
-          "low": 9375,
-          "close": 9777.5,
-          "volume": 19601800
-        },
         {
           "date": "2026-09-24",
           "open": 10677.5,
@@ -21543,6 +21535,14 @@
           "low": 5865,
           "close": 6027,
           "volume": 31698300
+        },
+        {
+          "date": "2026-12-21",
+          "open": 6193,
+          "high": 6194,
+          "low": 5914,
+          "close": 6030,
+          "volume": 3621300
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -21577,22 +21577,14 @@
       "region": "日本",
       "linkNode": "materials",
       "yahoo": "4186.T",
-      "price": 7647,
+      "price": 7744,
       "previousClose": 8073,
-      "change": -426,
-      "changePercent": -5.28,
+      "change": -329,
+      "changePercent": -4.08,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:49.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 7984,
-          "high": 8149,
-          "low": 7961,
-          "close": 8073,
-          "volume": 965000
-        },
         {
           "date": "2026-09-24",
           "open": 8223,
@@ -22064,6 +22056,14 @@
           "low": 7625,
           "close": 7647,
           "volume": 851500
+        },
+        {
+          "date": "2026-12-21",
+          "open": 7797,
+          "high": 7863,
+          "low": 7726,
+          "close": 7744,
+          "volume": 77500
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -22078,22 +22078,14 @@
       "region": "日本",
       "linkNode": "design",
       "yahoo": "6963.T",
-      "price": 3103,
+      "price": 3169,
       "previousClose": 4648,
-      "change": -1545,
-      "changePercent": -33.24,
+      "change": -1479,
+      "changePercent": -31.82,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:49.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 4553,
-          "high": 4674,
-          "low": 4537,
-          "close": 4648,
-          "volume": 2778300
-        },
         {
           "date": "2026-09-24",
           "open": 4742,
@@ -22565,6 +22557,14 @@
           "low": 3091,
           "close": 3103,
           "volume": 3325300
+        },
+        {
+          "date": "2026-12-21",
+          "open": 3196,
+          "high": 3207,
+          "low": 3160,
+          "close": 3169,
+          "volume": 336600
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -22579,22 +22579,14 @@
       "region": "日本",
       "linkNode": "demand",
       "yahoo": "6702.T",
-      "price": 3878,
+      "price": 4140,
       "previousClose": 3979,
-      "change": -101,
-      "changePercent": -2.54,
+      "change": 161,
+      "changePercent": 4.05,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-18T06:30:00.000Z",
+      "marketTime": "2026-12-21T00:16:52.000Z",
       "history": [
-        {
-          "date": "2026-09-18",
-          "open": 4000,
-          "high": 4014,
-          "low": 3937,
-          "close": 3979,
-          "volume": 7416200
-        },
         {
           "date": "2026-09-24",
           "open": 3839,
@@ -23066,6 +23058,14 @@
           "low": 3855,
           "close": 3878,
           "volume": 8694300
+        },
+        {
+          "date": "2026-12-21",
+          "open": 4000,
+          "high": 4156,
+          "low": 3995,
+          "close": 4140,
+          "volume": 1765900
         }
       ],
       "quoteSource": "Yahoo Finance chart",
