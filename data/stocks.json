@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "source": "yahoo-chart",
   "sourceNote": "Yahoo Finance chart 非官方公开接口；可能为延迟行情",
   "stocks": [
@@ -12,22 +12,14 @@
       "linkNode": "gpu-ai",
       "yahoo": "^SOX",
       "kind": "index",
-      "price": 9825.07,
-      "previousClose": 12465.24,
-      "change": -2640.17,
-      "changePercent": -21.18,
+      "price": 9634.8,
+      "previousClose": 12629.16,
+      "change": -2994.36,
+      "changePercent": -23.71,
       "currency": "USD",
       "exchange": "NIM",
-      "marketTime": "2026-12-28T22:15:59.000Z",
+      "marketTime": "2026-12-29T22:15:59.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 13130.759765625,
-          "high": 13269.330078125,
-          "low": 13082.009765625,
-          "close": 13136.669921875,
-          "volume": 0
-        },
         {
           "date": "2026-10-05",
           "open": 13148.83984375,
@@ -494,10 +486,18 @@
         },
         {
           "date": "2026-12-28",
-          "open": 9615.404296875,
-          "high": 9866.03125,
-          "low": 9571.5947265625,
-          "close": 9825.07421875,
+          "open": 9615.400390625,
+          "high": 9866.0302734375,
+          "low": 9571.58984375,
+          "close": 9825.0703125,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-29",
+          "open": 9727.12109375,
+          "high": 9789.4892578125,
+          "low": 9600.18359375,
+          "close": 9634.796875,
           "volume": 0
         }
       ],
@@ -514,22 +514,14 @@
       "linkNode": "demand",
       "yahoo": "^NDX",
       "kind": "index",
-      "price": 27924.63,
-      "previousClose": 30276.81,
-      "change": -2352.18,
-      "changePercent": -7.77,
+      "price": 27755.77,
+      "previousClose": 30339.33,
+      "change": -2583.56,
+      "changePercent": -8.52,
       "currency": "USD",
       "exchange": "NIM",
-      "marketTime": "2026-12-28T22:15:59.000Z",
+      "marketTime": "2026-12-29T22:15:59.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 30869.140625,
-          "high": 31017.529296875,
-          "low": 30737.0703125,
-          "close": 30807.9296875,
-          "volume": 7954430000
-        },
         {
           "date": "2026-10-05",
           "open": 30812.759765625,
@@ -996,11 +988,19 @@
         },
         {
           "date": "2026-12-28",
-          "open": 27814.02734375,
-          "high": 27949.27734375,
-          "low": 27651.708984375,
-          "close": 27924.634765625,
-          "volume": 991070314
+          "open": 27814.029296875,
+          "high": 27949.279296875,
+          "low": 27651.7109375,
+          "close": 27924.630859375,
+          "volume": 7950300000
+        },
+        {
+          "date": "2026-12-29",
+          "open": 27864.5390625,
+          "high": 27943.498046875,
+          "low": 27697.763671875,
+          "close": 27755.76953125,
+          "volume": 1017971000
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -1015,13 +1015,13 @@
       "region": "美国",
       "linkNode": "gpu-ai",
       "yahoo": "NVDA",
-      "price": 141.85,
-      "previousClose": 228.86,
-      "change": -87.01,
-      "changePercent": -38.02,
+      "price": 140.11,
+      "previousClose": 227.21,
+      "change": -87.1,
+      "changePercent": -38.33,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -1501,7 +1501,7 @@
           "high": 142.2899932861328,
           "low": 137.7100067138672,
           "close": 141.85000610351562,
-          "volume": 140549200
+          "volume": 141822800
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -1516,13 +1516,13 @@
       "region": "美国",
       "linkNode": "gpu-ai",
       "yahoo": "AMD",
-      "price": 484.13,
-      "previousClose": 607.87,
-      "change": -123.74,
-      "changePercent": -20.36,
+      "price": 476.95,
+      "previousClose": 607.57,
+      "change": -130.62,
+      "changePercent": -21.5,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -2002,7 +2002,7 @@
           "high": 486.5299987792969,
           "low": 467.7900085449219,
           "close": 484.1300048828125,
-          "volume": 14700800
+          "volume": 14774800
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -2017,13 +2017,13 @@
       "region": "美国",
       "linkNode": "design",
       "yahoo": "AVGO",
-      "price": 404.12,
-      "previousClose": 349.57,
-      "change": 54.55,
-      "changePercent": 15.6,
+      "price": 397.98,
+      "previousClose": 355.1,
+      "change": 42.88,
+      "changePercent": 12.08,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -2503,7 +2503,7 @@
           "high": 404.6499938964844,
           "low": 393.6199951171875,
           "close": 404.1199951171875,
-          "volume": 15866900
+          "volume": 15926100
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -2518,13 +2518,13 @@
       "region": "美国",
       "linkNode": "design",
       "yahoo": "QCOM",
-      "price": 164.41,
-      "previousClose": 187.48,
-      "change": -23.07,
-      "changePercent": -12.31,
+      "price": 163.08,
+      "previousClose": 184.1,
+      "change": -21.02,
+      "changePercent": -11.42,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -3019,13 +3019,13 @@
       "region": "美国",
       "linkNode": "design",
       "yahoo": "MRVL",
-      "price": 161.91,
-      "previousClose": 251.9,
-      "change": -89.99,
-      "changePercent": -35.72,
+      "price": 159.62,
+      "previousClose": 263.27,
+      "change": -103.65,
+      "changePercent": -39.37,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -3505,7 +3505,7 @@
           "high": 162.9600067138672,
           "low": 155.75999450683594,
           "close": 161.91000366210938,
-          "volume": 10481200
+          "volume": 10536800
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -3520,13 +3520,13 @@
       "region": "英国/美国",
       "linkNode": "design",
       "yahoo": "ARM",
-      "price": 187.12,
-      "previousClose": 283.33,
-      "change": -96.21,
-      "changePercent": -33.96,
+      "price": 179.79,
+      "previousClose": 293.67,
+      "change": -113.88,
+      "changePercent": -38.78,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -4006,7 +4006,7 @@
           "high": 187.91000366210938,
           "low": 179.3000030517578,
           "close": 187.1199951171875,
-          "volume": 2407800
+          "volume": 2420600
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -4021,13 +4021,13 @@
       "region": "美国",
       "linkNode": "wafer-foundry",
       "yahoo": "TXN",
-      "price": 295.19,
-      "previousClose": 278.31,
-      "change": 16.88,
-      "changePercent": 6.07,
+      "price": 292.01,
+      "previousClose": 281.69,
+      "change": 10.32,
+      "changePercent": 3.66,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -4522,13 +4522,13 @@
       "region": "美国",
       "linkNode": "design",
       "yahoo": "ADI",
-      "price": 362.43,
-      "previousClose": 395.43,
-      "change": -33,
-      "changePercent": -8.35,
+      "price": 358.64,
+      "previousClose": 398.22,
+      "change": -39.58,
+      "changePercent": -9.94,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -5023,13 +5023,13 @@
       "region": "美国",
       "linkNode": "wafer-foundry",
       "yahoo": "ON",
-      "price": 69.19,
-      "previousClose": 75.65,
-      "change": -6.46,
-      "changePercent": -8.54,
+      "price": 67.55,
+      "previousClose": 75.95,
+      "change": -8.4,
+      "changePercent": -11.06,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -5524,13 +5524,13 @@
       "region": "欧洲/美国",
       "linkNode": "design",
       "yahoo": "NXPI",
-      "price": 271.95,
-      "previousClose": 236.32,
-      "change": 35.63,
-      "changePercent": 15.08,
+      "price": 269.14,
+      "previousClose": 236.47,
+      "change": 32.67,
+      "changePercent": 13.82,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -6025,13 +6025,13 @@
       "region": "台湾/美国",
       "linkNode": "wafer-foundry",
       "yahoo": "TSM",
-      "price": 348.03,
-      "previousClose": 452.88,
-      "change": -104.85,
-      "changePercent": -23.15,
+      "price": 342.59,
+      "previousClose": 456.94,
+      "change": -114.35,
+      "changePercent": -25.03,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-28T21:00:02.000Z",
+      "marketTime": "2026-12-29T21:00:02.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -6511,7 +6511,7 @@
           "high": 349.2099914550781,
           "low": 341.3900146484375,
           "close": 348.0299987792969,
-          "volume": 8292200
+          "volume": 8317600
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -6526,13 +6526,13 @@
       "region": "台湾/美国",
       "linkNode": "wafer-foundry",
       "yahoo": "UMC",
-      "price": 12.63,
-      "previousClose": 23.85,
-      "change": -11.22,
-      "changePercent": -47.04,
+      "price": 12.5,
+      "previousClose": 24.72,
+      "change": -12.22,
+      "changePercent": -49.43,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-28T21:00:02.000Z",
+      "marketTime": "2026-12-29T21:00:02.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -7027,13 +7027,13 @@
       "region": "美国",
       "linkNode": "wafer-foundry",
       "yahoo": "GFS",
-      "price": 39.03,
-      "previousClose": 47.78,
-      "change": -8.75,
-      "changePercent": -18.31,
+      "price": 37.99,
+      "previousClose": 47.86,
+      "change": -9.87,
+      "changePercent": -20.62,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -7528,13 +7528,13 @@
       "region": "美国",
       "linkNode": "memory",
       "yahoo": "MU",
-      "price": 746.26,
-      "previousClose": 1053.98,
-      "change": -307.72,
-      "changePercent": -29.2,
+      "price": 712.35,
+      "previousClose": 1065.08,
+      "change": -352.73,
+      "changePercent": -33.12,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -8014,7 +8014,7 @@
           "high": 752.8800048828125,
           "low": 725.3200073242188,
           "close": 746.260009765625,
-          "volume": 24139400
+          "volume": 24320000
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -8029,13 +8029,13 @@
       "region": "美国",
       "linkNode": "nand",
       "yahoo": "WDC",
-      "price": 358.47,
-      "previousClose": 453.23,
-      "change": -94.76,
-      "changePercent": -20.91,
+      "price": 350.88,
+      "previousClose": 453.48,
+      "change": -102.6,
+      "changePercent": -22.63,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -8530,13 +8530,13 @@
       "region": "美国",
       "linkNode": "nand",
       "yahoo": "STX",
-      "price": 606.51,
-      "previousClose": 921.51,
-      "change": -315,
-      "changePercent": -34.18,
+      "price": 602.76,
+      "previousClose": 913.45,
+      "change": -310.69,
+      "changePercent": -34.01,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -9031,13 +9031,13 @@
       "region": "美国",
       "linkNode": "wafer-foundry",
       "yahoo": "INTC",
-      "price": 58.44,
-      "previousClose": 116.03,
-      "change": -57.59,
-      "changePercent": -49.63,
+      "price": 57.5,
+      "previousClose": 115.93,
+      "change": -58.43,
+      "changePercent": -50.4,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -9517,7 +9517,7 @@
           "high": 58.7400016784668,
           "low": 55.90999984741211,
           "close": 58.439998626708984,
-          "volume": 70555700
+          "volume": 70811900
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -9532,13 +9532,13 @@
       "region": "欧洲/美国",
       "linkNode": "equipment",
       "yahoo": "ASML",
-      "price": 1402.11,
-      "previousClose": 1771.41,
-      "change": -369.3,
-      "changePercent": -20.85,
+      "price": 1375.28,
+      "previousClose": 1834.39,
+      "change": -459.11,
+      "changePercent": -25.03,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -10033,13 +10033,13 @@
       "region": "美国",
       "linkNode": "equipment",
       "yahoo": "AMAT",
-      "price": 303.99,
-      "previousClose": 486.76,
-      "change": -182.77,
-      "changePercent": -37.55,
+      "price": 298.04,
+      "previousClose": 512.01,
+      "change": -213.97,
+      "changePercent": -41.79,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -10519,7 +10519,7 @@
           "high": 306.29998779296875,
           "low": 293.9200134277344,
           "close": 303.989990234375,
-          "volume": 6236000
+          "volume": 6252300
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -10534,13 +10534,13 @@
       "region": "美国",
       "linkNode": "equipment",
       "yahoo": "LRCX",
-      "price": 185.93,
-      "previousClose": 314.47,
-      "change": -128.54,
-      "changePercent": -40.88,
+      "price": 181.22,
+      "previousClose": 323.86,
+      "change": -142.64,
+      "changePercent": -44.04,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -11020,7 +11020,7 @@
           "high": 186.75,
           "low": 176.83999633789062,
           "close": 185.92999267578125,
-          "volume": 9436500
+          "volume": 9452500
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -11035,13 +11035,13 @@
       "region": "美国",
       "linkNode": "equipment",
       "yahoo": "KLAC",
-      "price": 141.76,
-      "previousClose": 189.17,
-      "change": -47.41,
-      "changePercent": -25.06,
+      "price": 139.43,
+      "previousClose": 196.53,
+      "change": -57.1,
+      "changePercent": -29.05,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -11536,13 +11536,13 @@
       "region": "美国",
       "linkNode": "equipment",
       "yahoo": "TER",
-      "price": 228.06,
-      "previousClose": 401.3,
-      "change": -173.24,
-      "changePercent": -43.17,
+      "price": 220.31,
+      "previousClose": 403.02,
+      "change": -182.71,
+      "changePercent": -45.34,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -12037,13 +12037,13 @@
       "region": "美国",
       "linkNode": "equipment",
       "yahoo": "ONTO",
-      "price": 175,
-      "previousClose": 288.74,
-      "change": -113.74,
-      "changePercent": -39.39,
+      "price": 167.19,
+      "previousClose": 304.69,
+      "change": -137.5,
+      "changePercent": -45.13,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-28T21:00:02.000Z",
+      "marketTime": "2026-12-29T21:00:02.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -12538,13 +12538,13 @@
       "region": "美国/中国大陆",
       "linkNode": "equipment",
       "yahoo": "ACMR",
-      "price": 37.2,
-      "previousClose": 75.95,
-      "change": -38.75,
-      "changePercent": -51.02,
+      "price": 36.13,
+      "previousClose": 75.61,
+      "change": -39.48,
+      "changePercent": -52.22,
       "currency": "USD",
       "exchange": "NGM",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -13039,13 +13039,13 @@
       "region": "美国",
       "linkNode": "optical",
       "yahoo": "COHR",
-      "price": 252,
-      "previousClose": 282.45,
-      "change": -30.45,
-      "changePercent": -10.78,
+      "price": 248.2,
+      "previousClose": 292.21,
+      "change": -44.01,
+      "changePercent": -15.06,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-28T21:00:02.000Z",
+      "marketTime": "2026-12-29T21:00:02.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -13540,13 +13540,13 @@
       "region": "美国",
       "linkNode": "optical",
       "yahoo": "LITE",
-      "price": 633.54,
-      "previousClose": 921.32,
-      "change": -287.78,
-      "changePercent": -31.24,
+      "price": 626.93,
+      "previousClose": 973.49,
+      "change": -346.56,
+      "changePercent": -35.6,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -14041,13 +14041,13 @@
       "region": "美国",
       "linkNode": "optical",
       "yahoo": "CIEN",
-      "price": 266.31,
-      "previousClose": 344.19,
-      "change": -77.88,
-      "changePercent": -22.63,
+      "price": 264.99,
+      "previousClose": 354.92,
+      "change": -89.93,
+      "changePercent": -25.34,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-28T21:00:02.000Z",
+      "marketTime": "2026-12-29T21:00:02.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -14542,13 +14542,13 @@
       "region": "美国",
       "linkNode": "module",
       "yahoo": "FLEX",
-      "price": 85.35,
-      "previousClose": 113.04,
-      "change": -27.69,
-      "changePercent": -24.5,
+      "price": 87.39,
+      "previousClose": 113.83,
+      "change": -26.44,
+      "changePercent": -23.23,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:01.000Z",
+      "marketTime": "2026-12-29T21:00:01.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -15043,13 +15043,13 @@
       "region": "美国",
       "linkNode": "module",
       "yahoo": "SMCI",
-      "price": 26.73,
-      "previousClose": 41.78,
-      "change": -15.05,
-      "changePercent": -36.02,
+      "price": 26.34,
+      "previousClose": 41.02,
+      "change": -14.68,
+      "changePercent": -35.79,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-28T21:00:00.000Z",
+      "marketTime": "2026-12-29T21:00:00.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -15529,7 +15529,7 @@
           "high": 27.09000015258789,
           "low": 26.440000534057617,
           "close": 26.729999542236328,
-          "volume": 19405300
+          "volume": 19481100
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -15544,13 +15544,13 @@
       "region": "美国",
       "linkNode": "demand",
       "yahoo": "DELL",
-      "price": 357.63,
-      "previousClose": 543.43,
-      "change": -185.8,
-      "changePercent": -34.19,
+      "price": 357.18,
+      "previousClose": 539.59,
+      "change": -182.41,
+      "changePercent": -33.81,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-28T21:02:15.000Z",
+      "marketTime": "2026-12-29T21:03:32.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -16045,13 +16045,13 @@
       "region": "美国",
       "linkNode": "demand",
       "yahoo": "HPE",
-      "price": 49.92,
-      "previousClose": 62.63,
-      "change": -12.71,
-      "changePercent": -20.29,
+      "price": 49.1,
+      "previousClose": 61.49,
+      "change": -12.39,
+      "changePercent": -20.15,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-28T21:02:16.000Z",
+      "marketTime": "2026-12-29T21:02:27.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -16547,13 +16547,13 @@
       "linkNode": "demand",
       "yahoo": "^N225",
       "kind": "index",
-      "price": 60492.69,
-      "previousClose": 65481.27,
-      "change": -4988.58,
-      "changePercent": -7.62,
+      "price": 61131.05,
+      "previousClose": 66753.72,
+      "change": -5622.67,
+      "changePercent": -8.42,
       "currency": "JPY",
       "exchange": "OSA",
-      "marketTime": "2026-12-29T03:33:20.000Z",
+      "marketTime": "2026-12-30T01:43:05.000Z",
       "history": [
         {
           "date": "2026-10-02",
@@ -17028,11 +17028,11 @@
           "volume": 122100000
         },
         {
-          "date": "2026-12-29",
-          "open": 60295.2109375,
-          "high": 60602.8984375,
-          "low": 60290.5703125,
-          "close": 60492.69140625,
+          "date": "2026-12-30",
+          "open": 60564.51953125,
+          "high": 61155.05859375,
+          "low": 60507.19140625,
+          "close": 61131.05078125,
           "volume": 0
         }
       ],
@@ -17048,22 +17048,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "8035.T",
-      "price": 8142,
-      "previousClose": 11505,
-      "change": -3363,
-      "changePercent": -29.23,
+      "price": 8106,
+      "previousClose": 11815,
+      "change": -3709,
+      "changePercent": -31.39,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:20.000Z",
+      "marketTime": "2026-12-30T01:43:09.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 12435,
-          "high": 12435,
-          "low": 11995,
-          "close": 12100,
-          "volume": 19102700
-        },
         {
           "date": "2026-10-05",
           "open": 12400,
@@ -17533,8 +17525,16 @@
           "open": 8137,
           "high": 8307,
           "low": 8102,
-          "close": 8142,
-          "volume": 6791600
+          "close": 8220,
+          "volume": 11968300
+        },
+        {
+          "date": "2026-12-30",
+          "open": 8097,
+          "high": 8169,
+          "low": 8012,
+          "close": 8106,
+          "volume": 4330400
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -17549,22 +17549,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "6857.T",
-      "price": 27050,
-      "previousClose": 33910,
-      "change": -6860,
-      "changePercent": -20.23,
+      "price": 27075,
+      "previousClose": 34260,
+      "change": -7185,
+      "changePercent": -20.97,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:22.000Z",
+      "marketTime": "2026-12-30T01:43:09.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 37700,
-          "high": 39580,
-          "low": 37310,
-          "close": 38630,
-          "volume": 16856700
-        },
         {
           "date": "2026-10-05",
           "open": 40000,
@@ -18034,8 +18026,16 @@
           "open": 27000,
           "high": 27435,
           "low": 26770,
-          "close": 27050,
-          "volume": 8104800
+          "close": 27200,
+          "volume": 12179700
+        },
+        {
+          "date": "2026-12-30",
+          "open": 26800,
+          "high": 27205,
+          "low": 26435,
+          "close": 27075,
+          "volume": 6162200
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -18050,22 +18050,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "6146.T",
-      "price": 46770,
-      "previousClose": 56680,
-      "change": -9910,
-      "changePercent": -17.48,
+      "price": 46440,
+      "previousClose": 57450,
+      "change": -11010,
+      "changePercent": -19.16,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:20.000Z",
+      "marketTime": "2026-12-30T01:42:49.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 60000,
-          "high": 61100,
-          "low": 59630,
-          "close": 60290,
-          "volume": 1582400
-        },
         {
           "date": "2026-10-05",
           "open": 62290,
@@ -18535,8 +18527,16 @@
           "open": 46440,
           "high": 47550,
           "low": 46310,
-          "close": 46770,
-          "volume": 985200
+          "close": 46660,
+          "volume": 1505900
+        },
+        {
+          "date": "2026-12-30",
+          "open": 46080,
+          "high": 46610,
+          "low": 45690,
+          "close": 46440,
+          "volume": 618400
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -18551,22 +18551,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "6920.T",
-      "price": 37930,
-      "previousClose": 41000,
-      "change": -3070,
-      "changePercent": -7.49,
+      "price": 37600,
+      "previousClose": 41130,
+      "change": -3530,
+      "changePercent": -8.58,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:21.000Z",
+      "marketTime": "2026-12-30T01:43:07.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 46110,
-          "high": 48950,
-          "low": 45730,
-          "close": 46130,
-          "volume": 6802900
-        },
         {
           "date": "2026-10-05",
           "open": 47000,
@@ -19036,8 +19028,16 @@
           "open": 38480,
           "high": 39870,
           "low": 37370,
-          "close": 37930,
-          "volume": 4787500
+          "close": 37850,
+          "volume": 6204300
+        },
+        {
+          "date": "2026-12-30",
+          "open": 37270,
+          "high": 37780,
+          "low": 36810,
+          "close": 37600,
+          "volume": 2463500
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -19052,22 +19052,14 @@
       "region": "日本",
       "linkNode": "equipment",
       "yahoo": "7735.T",
-      "price": 7432,
-      "previousClose": 14530,
-      "change": -7098,
-      "changePercent": -48.85,
+      "price": 7398,
+      "previousClose": 14540,
+      "change": -7142,
+      "changePercent": -49.12,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:20.000Z",
+      "marketTime": "2026-12-30T01:43:08.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 15500,
-          "high": 15690,
-          "low": 15320,
-          "close": 15465,
-          "volume": 1769000
-        },
         {
           "date": "2026-10-05",
           "open": 15725,
@@ -19537,8 +19529,16 @@
           "open": 7444,
           "high": 7493,
           "low": 7366,
-          "close": 7432,
-          "volume": 881400
+          "close": 7485,
+          "volume": 1497200
+        },
+        {
+          "date": "2026-12-30",
+          "open": 7372,
+          "high": 7435,
+          "low": 7257,
+          "close": 7398,
+          "volume": 614700
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -19553,22 +19553,14 @@
       "region": "日本",
       "linkNode": "design",
       "yahoo": "6723.T",
-      "price": 2526.5,
-      "previousClose": 3458,
-      "change": -931.5,
-      "changePercent": -26.94,
+      "price": 2517.5,
+      "previousClose": 3477,
+      "change": -959.5,
+      "changePercent": -27.6,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:21.000Z",
+      "marketTime": "2026-12-30T01:43:07.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 3589,
-          "high": 3599,
-          "low": 3473,
-          "close": 3575,
-          "volume": 10618300
-        },
         {
           "date": "2026-10-05",
           "open": 3715,
@@ -20036,10 +20028,18 @@
         {
           "date": "2026-12-29",
           "open": 2506,
-          "high": 2537.5,
+          "high": 2542.5,
           "low": 2450,
-          "close": 2526.5,
-          "volume": 2723300
+          "close": 2541.5,
+          "volume": 6139800
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2497,
+          "high": 2542,
+          "low": 2495,
+          "close": 2517.5,
+          "volume": 2031200
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -20054,22 +20054,14 @@
       "region": "日本",
       "linkNode": "materials",
       "yahoo": "3436.T",
-      "price": 2402,
-      "previousClose": 3040,
-      "change": -638,
-      "changePercent": -20.99,
+      "price": 2399,
+      "previousClose": 3316,
+      "change": -917,
+      "changePercent": -27.65,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:21.000Z",
+      "marketTime": "2026-12-30T01:42:56.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 3471,
-          "high": 3617,
-          "low": 3441,
-          "close": 3588,
-          "volume": 11551100
-        },
         {
           "date": "2026-10-05",
           "open": 3690,
@@ -20539,8 +20531,16 @@
           "open": 2338,
           "high": 2413,
           "low": 2322.5,
-          "close": 2402,
-          "volume": 4710000
+          "close": 2412,
+          "volume": 7683100
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2370,
+          "high": 2408,
+          "low": 2341.5,
+          "close": 2399,
+          "volume": 2335500
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -20555,22 +20555,14 @@
       "region": "日本",
       "linkNode": "materials",
       "yahoo": "4063.T",
-      "price": 5582,
-      "previousClose": 5749,
-      "change": -167,
-      "changePercent": -2.9,
+      "price": 5614,
+      "previousClose": 5945,
+      "change": -331,
+      "changePercent": -5.57,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:14.000Z",
+      "marketTime": "2026-12-30T01:43:08.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 5927,
-          "high": 6038,
-          "low": 5916,
-          "close": 6030,
-          "volume": 5867000
-        },
         {
           "date": "2026-10-05",
           "open": 6150,
@@ -21038,10 +21030,18 @@
         {
           "date": "2026-12-29",
           "open": 5530,
-          "high": 5590,
+          "high": 5592,
           "low": 5514,
-          "close": 5582,
-          "volume": 1026900
+          "close": 5592,
+          "volume": 2780000
+        },
+        {
+          "date": "2026-12-30",
+          "open": 5555,
+          "high": 5623,
+          "low": 5543,
+          "close": 5614,
+          "volume": 743800
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -21056,22 +21056,14 @@
       "region": "日本",
       "linkNode": "packaging",
       "yahoo": "4062.T",
-      "price": 5587,
-      "previousClose": 11020,
-      "change": -5433,
-      "changePercent": -49.3,
+      "price": 5577,
+      "previousClose": 11030,
+      "change": -5453,
+      "changePercent": -49.44,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:22.000Z",
+      "marketTime": "2026-12-30T01:43:10.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 11995,
-          "high": 12270,
-          "low": 11625,
-          "close": 12100,
-          "volume": 11475100
-        },
         {
           "date": "2026-10-05",
           "open": 12400,
@@ -21539,10 +21531,18 @@
         {
           "date": "2026-12-29",
           "open": 5550,
-          "high": 5612,
+          "high": 5637,
           "low": 5448,
-          "close": 5587,
-          "volume": 9295300
+          "close": 5597,
+          "volume": 15006000
+        },
+        {
+          "date": "2026-12-30",
+          "open": 5520,
+          "high": 5628,
+          "low": 5409,
+          "close": 5577,
+          "volume": 8490000
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -21577,22 +21577,14 @@
       "region": "日本",
       "linkNode": "materials",
       "yahoo": "4186.T",
-      "price": 7401,
-      "previousClose": 8262,
-      "change": -861,
-      "changePercent": -10.42,
+      "price": 7340,
+      "previousClose": 8617,
+      "change": -1277,
+      "changePercent": -14.82,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:18.000Z",
+      "marketTime": "2026-12-30T01:43:02.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 8860,
-          "high": 8992,
-          "low": 8820,
-          "close": 8908,
-          "volume": 507200
-        },
         {
           "date": "2026-10-05",
           "open": 9204,
@@ -22060,10 +22052,18 @@
         {
           "date": "2026-12-29",
           "open": 7356,
-          "high": 7409,
+          "high": 7437,
           "low": 7268,
-          "close": 7401,
-          "volume": 166900
+          "close": 7436,
+          "volume": 366900
+        },
+        {
+          "date": "2026-12-30",
+          "open": 7333,
+          "high": 7387,
+          "low": 7262,
+          "close": 7340,
+          "volume": 135600
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -22078,22 +22078,14 @@
       "region": "日本",
       "linkNode": "design",
       "yahoo": "6963.T",
-      "price": 3242,
-      "previousClose": 4872,
-      "change": -1630,
-      "changePercent": -33.46,
+      "price": 3220,
+      "previousClose": 4940,
+      "change": -1720,
+      "changePercent": -34.82,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:08.000Z",
+      "marketTime": "2026-12-30T01:43:11.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 5051,
-          "high": 5233,
-          "low": 4968,
-          "close": 5228,
-          "volume": 3316400
-        },
         {
           "date": "2026-10-05",
           "open": 5300,
@@ -22563,8 +22555,16 @@
           "open": 3200,
           "high": 3253,
           "low": 3182,
-          "close": 3242,
-          "volume": 659700
+          "close": 3249,
+          "volume": 1431200
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3197,
+          "high": 3243,
+          "low": 3175,
+          "close": 3220,
+          "volume": 389600
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -22579,22 +22579,14 @@
       "region": "日本",
       "linkNode": "demand",
       "yahoo": "6702.T",
-      "price": 4193,
-      "previousClose": 3945,
-      "change": 248,
-      "changePercent": 6.29,
+      "price": 4356,
+      "previousClose": 3957,
+      "change": 399,
+      "changePercent": 10.08,
       "currency": "JPY",
       "exchange": "JPX",
-      "marketTime": "2026-12-29T03:33:18.000Z",
+      "marketTime": "2026-12-30T01:43:06.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 4014,
-          "high": 4095,
-          "low": 4014,
-          "close": 4069,
-          "volume": 5591400
-        },
         {
           "date": "2026-10-05",
           "open": 4037,
@@ -23062,10 +23054,18 @@
         {
           "date": "2026-12-29",
           "open": 4183,
-          "high": 4209,
+          "high": 4210,
           "low": 4167,
-          "close": 4193,
-          "volume": 1288300
+          "close": 4198,
+          "volume": 3198600
+        },
+        {
+          "date": "2026-12-30",
+          "open": 4229,
+          "high": 4362,
+          "low": 4219,
+          "close": 4356,
+          "volume": 2160000
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -23080,22 +23080,14 @@
       "region": "台湾",
       "linkNode": "wafer-foundry",
       "yahoo": "2330.TW",
-      "price": 2145,
-      "previousClose": 2475,
-      "change": -330,
-      "changePercent": -13.33,
+      "price": 2135,
+      "previousClose": 2480,
+      "change": -345,
+      "changePercent": -13.91,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:10.000Z",
+      "marketTime": "2026-12-30T01:37:52.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 2505,
-          "high": 2515,
-          "low": 2495,
-          "close": 2500,
-          "volume": 13944020
-        },
         {
           "date": "2026-10-05",
           "open": 2550,
@@ -23565,8 +23557,16 @@
           "open": 2150,
           "high": 2155,
           "low": 2125,
-          "close": 2145,
-          "volume": 9663883
+          "close": 2140,
+          "volume": 16071317
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2135,
+          "high": 2140,
+          "low": 2130,
+          "close": 2135,
+          "volume": 3172245
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -23581,22 +23581,14 @@
       "region": "台湾",
       "linkNode": "wafer-foundry",
       "yahoo": "2303.TW",
-      "price": 84.9,
-      "previousClose": 153.5,
-      "change": -68.6,
-      "changePercent": -44.69,
+      "price": 83.4,
+      "previousClose": 154.5,
+      "change": -71.1,
+      "changePercent": -46.02,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:20.000Z",
+      "marketTime": "2026-12-30T01:38:10.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 159,
-          "high": 162.5,
-          "low": 157.5,
-          "close": 161.5,
-          "volume": 98989171
-        },
         {
           "date": "2026-10-05",
           "open": 164.5,
@@ -24066,8 +24058,16 @@
           "open": 83.0999984741211,
           "high": 85.19999694824219,
           "low": 82.69999694824219,
-          "close": 84.9000015258789,
-          "volume": 38310702
+          "close": 84.80000305175781,
+          "volume": 54277336
+        },
+        {
+          "date": "2026-12-30",
+          "open": 84,
+          "high": 84.0999984741211,
+          "low": 82.80000305175781,
+          "close": 83.4000015258789,
+          "volume": 11321683
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -24082,22 +24082,14 @@
       "region": "台湾",
       "linkNode": "design",
       "yahoo": "2454.TW",
-      "price": 3675,
-      "previousClose": 4910,
-      "change": -1235,
-      "changePercent": -25.15,
+      "price": 3655,
+      "previousClose": 4920,
+      "change": -1265,
+      "changePercent": -25.71,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:18.000Z",
+      "marketTime": "2026-12-30T01:38:06.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 4950,
-          "high": 4970,
-          "low": 4880,
-          "close": 4950,
-          "volume": 3845306
-        },
         {
           "date": "2026-10-05",
           "open": 4980,
@@ -24568,7 +24560,15 @@
           "high": 3695,
           "low": 3555,
           "close": 3675,
-          "volume": 3993643
+          "volume": 5135205
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3655,
+          "high": 3675,
+          "low": 3620,
+          "close": 3655,
+          "volume": 937078
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -24583,22 +24583,14 @@
       "region": "台湾",
       "linkNode": "design",
       "yahoo": "2379.TW",
-      "price": 913,
+      "price": 929,
       "previousClose": 760,
-      "change": 153,
-      "changePercent": 20.13,
+      "change": 169,
+      "changePercent": 22.24,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:20.000Z",
+      "marketTime": "2026-12-30T01:38:11.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 765,
-          "high": 765,
-          "low": 750,
-          "close": 754,
-          "volume": 1557950
-        },
         {
           "date": "2026-10-05",
           "open": 760,
@@ -25068,8 +25060,16 @@
           "open": 873,
           "high": 928,
           "low": 856,
-          "close": 913,
-          "volume": 6610121
+          "close": 910,
+          "volume": 9042352
+        },
+        {
+          "date": "2026-12-30",
+          "open": 920,
+          "high": 952,
+          "low": 910,
+          "close": 929,
+          "volume": 3313455
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -25084,22 +25084,14 @@
       "region": "台湾",
       "linkNode": "design",
       "yahoo": "3034.TW",
-      "price": 449,
-      "previousClose": 540,
-      "change": -91,
-      "changePercent": -16.85,
+      "price": 445.5,
+      "previousClose": 546,
+      "change": -100.5,
+      "changePercent": -18.41,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:27:45.000Z",
+      "marketTime": "2026-12-30T01:37:42.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 541,
-          "high": 543,
-          "low": 533,
-          "close": 537,
-          "volume": 2731765
-        },
         {
           "date": "2026-10-05",
           "open": 543,
@@ -25569,8 +25561,16 @@
           "open": 438,
           "high": 452,
           "low": 430.5,
-          "close": 449,
-          "volume": 822496
+          "close": 448,
+          "volume": 1431340
+        },
+        {
+          "date": "2026-12-30",
+          "open": 444.5,
+          "high": 451,
+          "low": 443.5,
+          "close": 445.5,
+          "volume": 152929
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -25585,22 +25585,14 @@
       "region": "台湾",
       "linkNode": "design",
       "yahoo": "3661.TW",
-      "price": 3895,
-      "previousClose": 3685,
-      "change": 210,
-      "changePercent": 5.7,
+      "price": 3790,
+      "previousClose": 3740,
+      "change": 50,
+      "changePercent": 1.34,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:27:46.000Z",
+      "marketTime": "2026-12-30T01:37:19.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 3765,
-          "high": 3855,
-          "low": 3765,
-          "close": 3810,
-          "volume": 1183090
-        },
         {
           "date": "2026-10-05",
           "open": 3875,
@@ -26069,9 +26061,17 @@
           "date": "2026-12-29",
           "open": 3935,
           "high": 3950,
-          "low": 3835,
-          "close": 3895,
-          "volume": 1662796
+          "low": 3820,
+          "close": 3855,
+          "volume": 2318002
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3820,
+          "high": 3880,
+          "low": 3730,
+          "close": 3790,
+          "volume": 721992
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -26086,22 +26086,14 @@
       "region": "台湾",
       "linkNode": "packaging",
       "yahoo": "3711.TW",
-      "price": 523,
-      "previousClose": 687,
-      "change": -164,
-      "changePercent": -23.87,
+      "price": 509,
+      "previousClose": 703,
+      "change": -194,
+      "changePercent": -27.6,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:20.000Z",
+      "marketTime": "2026-12-30T01:38:07.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 711,
-          "high": 722,
-          "low": 704,
-          "close": 713,
-          "volume": 11148184
-        },
         {
           "date": "2026-10-05",
           "open": 747,
@@ -26571,8 +26563,16 @@
           "open": 515,
           "high": 525,
           "low": 507,
-          "close": 523,
-          "volume": 6508292
+          "close": 520,
+          "volume": 9713986
+        },
+        {
+          "date": "2026-12-30",
+          "open": 512,
+          "high": 514,
+          "low": 503,
+          "close": 509,
+          "volume": 2069500
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -26587,22 +26587,14 @@
       "region": "台湾",
       "linkNode": "dram",
       "yahoo": "2408.TW",
-      "price": 287.5,
-      "previousClose": 506,
-      "change": -218.5,
-      "changePercent": -43.18,
+      "price": 280.5,
+      "previousClose": 519,
+      "change": -238.5,
+      "changePercent": -45.95,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:24.000Z",
+      "marketTime": "2026-12-30T01:38:11.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 532,
-          "high": 534,
-          "low": 521,
-          "close": 526,
-          "volume": 35339332
-        },
         {
           "date": "2026-10-05",
           "open": 521,
@@ -27073,7 +27065,15 @@
           "high": 290.5,
           "low": 271.5,
           "close": 287.5,
-          "volume": 22804713
+          "volume": 29421924
+        },
+        {
+          "date": "2026-12-30",
+          "open": 278,
+          "high": 281.5,
+          "low": 270.5,
+          "close": 280.5,
+          "volume": 13529065
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -27088,22 +27088,14 @@
       "region": "台湾",
       "linkNode": "memory",
       "yahoo": "2344.TW",
-      "price": 101.5,
-      "previousClose": 174,
-      "change": -72.5,
-      "changePercent": -41.67,
+      "price": 100,
+      "previousClose": 179.5,
+      "change": -79.5,
+      "changePercent": -44.29,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:23.000Z",
+      "marketTime": "2026-12-30T01:38:08.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 182.5,
-          "high": 184,
-          "low": 177.5,
-          "close": 179,
-          "volume": 73700053
-        },
         {
           "date": "2026-10-05",
           "open": 177.5,
@@ -27574,7 +27566,15 @@
           "high": 102.5,
           "low": 96.80000305175781,
           "close": 101.5,
-          "volume": 33685941
+          "volume": 47192819
+        },
+        {
+          "date": "2026-12-30",
+          "open": 98.69999694824219,
+          "high": 100.5,
+          "low": 97.19999694824219,
+          "close": 100,
+          "volume": 17765212
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -27589,22 +27589,14 @@
       "region": "台湾",
       "linkNode": "materials",
       "yahoo": "6488.TWO",
-      "price": 578,
-      "previousClose": 945,
-      "change": -367,
-      "changePercent": -38.84,
+      "price": 600,
+      "previousClose": 1035,
+      "change": -435,
+      "changePercent": -42.03,
       "currency": "TWD",
       "exchange": "TWO",
-      "marketTime": "2026-12-29T03:28:18.000Z",
+      "marketTime": "2026-12-30T01:38:11.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 1090,
-          "high": 1190,
-          "low": 1075,
-          "close": 1190,
-          "volume": 15522848
-        },
         {
           "date": "2026-10-05",
           "open": 1220,
@@ -28075,7 +28067,15 @@
           "high": 578,
           "low": 548,
           "close": 578,
-          "volume": 4228322
+          "volume": 4172575
+        },
+        {
+          "date": "2026-12-30",
+          "open": 592,
+          "high": 618,
+          "low": 584,
+          "close": 600,
+          "volume": 10902959
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -28090,22 +28090,14 @@
       "region": "台湾",
       "linkNode": "design",
       "yahoo": "3443.TW",
-      "price": 6625,
-      "previousClose": 7925,
-      "change": -1300,
-      "changePercent": -16.4,
+      "price": 6510,
+      "previousClose": 8040,
+      "change": -1530,
+      "changePercent": -19.03,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:21.000Z",
+      "marketTime": "2026-12-30T01:37:19.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 7895,
-          "high": 8005,
-          "low": 7835,
-          "close": 7900,
-          "volume": 348567
-        },
         {
           "date": "2026-10-05",
           "open": 8150,
@@ -28576,7 +28568,15 @@
           "high": 6625,
           "low": 6230,
           "close": 6625,
-          "volume": 1259574
+          "volume": 1357527
+        },
+        {
+          "date": "2026-12-30",
+          "open": 6705,
+          "high": 6795,
+          "low": 6440,
+          "close": 6510,
+          "volume": 507108
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -28591,22 +28591,14 @@
       "region": "台湾",
       "linkNode": "module",
       "yahoo": "2382.TW",
-      "price": 290,
-      "previousClose": 336.5,
-      "change": -46.5,
-      "changePercent": -13.82,
+      "price": 284.5,
+      "previousClose": 333.5,
+      "change": -49,
+      "changePercent": -14.69,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:07.000Z",
+      "marketTime": "2026-12-30T01:38:02.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 333,
-          "high": 334.5,
-          "low": 330,
-          "close": 332,
-          "volume": 9953881
-        },
         {
           "date": "2026-10-05",
           "open": 335,
@@ -29074,10 +29066,18 @@
         {
           "date": "2026-12-29",
           "open": 291.5,
-          "high": 291.5,
+          "high": 292,
           "low": 287,
-          "close": 290,
-          "volume": 4107084
+          "close": 292,
+          "volume": 8659066
+        },
+        {
+          "date": "2026-12-30",
+          "open": 287,
+          "high": 287.5,
+          "low": 283.5,
+          "close": 284.5,
+          "volume": 1557590
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -29092,22 +29092,14 @@
       "region": "台湾",
       "linkNode": "module",
       "yahoo": "3231.TW",
-      "price": 149.5,
-      "previousClose": 185.5,
+      "price": 148.5,
+      "previousClose": 184.5,
       "change": -36,
-      "changePercent": -19.41,
+      "changePercent": -19.51,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:19.000Z",
+      "marketTime": "2026-12-30T01:38:03.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 190.5,
-          "high": 191,
-          "low": 186,
-          "close": 186.5,
-          "volume": 35638290
-        },
         {
           "date": "2026-10-05",
           "open": 188.5,
@@ -29575,10 +29567,18 @@
         {
           "date": "2026-12-29",
           "open": 148,
-          "high": 149.5,
+          "high": 151,
           "low": 145.5,
-          "close": 149.5,
-          "volume": 9796793
+          "close": 151,
+          "volume": 19196246
+        },
+        {
+          "date": "2026-12-30",
+          "open": 149,
+          "high": 149.5,
+          "low": 148,
+          "close": 148.5,
+          "volume": 2448877
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -29593,22 +29593,14 @@
       "region": "台湾",
       "linkNode": "module",
       "yahoo": "6669.TW",
-      "price": 1635,
-      "previousClose": 2100,
-      "change": -465,
-      "changePercent": -22.14,
+      "price": 1580,
+      "previousClose": 2090,
+      "change": -510,
+      "changePercent": -24.4,
       "currency": "TWD",
       "exchange": "TAI",
-      "marketTime": "2026-12-29T03:28:24.000Z",
+      "marketTime": "2026-12-30T01:38:02.000Z",
       "history": [
-        {
-          "date": "2026-10-02",
-          "open": 2115,
-          "high": 2125,
-          "low": 2080,
-          "close": 2085,
-          "volume": 2022561
-        },
         {
           "date": "2026-10-05",
           "open": 2115,
@@ -30078,8 +30070,16 @@
           "open": 1620,
           "high": 1660,
           "low": 1570,
-          "close": 1635,
-          "volume": 1549277
+          "close": 1640,
+          "volume": 2191606
+        },
+        {
+          "date": "2026-12-30",
+          "open": 1605,
+          "high": 1620,
+          "low": 1575,
+          "close": 1580,
+          "volume": 438456
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -30095,13 +30095,13 @@
       "linkNode": "demand",
       "yahoo": "000001.SS",
       "kind": "index",
-      "price": 3562.14,
-      "previousClose": 3830.45,
-      "change": -268.31,
-      "changePercent": -7,
+      "price": 3571.18,
+      "previousClose": 3842.2,
+      "change": -271.02,
+      "changePercent": -7.05,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:15.000Z",
+      "marketTime": "2026-12-30T01:43:10.000Z",
       "history": [
         {
           "date": "2026-09-30",
@@ -30576,12 +30576,12 @@
           "volume": 380000
         },
         {
-          "date": "2026-12-29",
-          "open": 3554.25830078125,
-          "high": 3568.84619140625,
-          "low": 3547.256591796875,
-          "close": 3562.138671875,
-          "volume": 4007008920
+          "date": "2026-12-30",
+          "open": 3553.103515625,
+          "high": 3573.691650390625,
+          "low": 3552.049072265625,
+          "close": 3571.179443359375,
+          "volume": 19925008
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -30597,13 +30597,13 @@
       "linkNode": "demand",
       "yahoo": "399001.SZ",
       "kind": "index",
-      "price": 10346.06,
-      "previousClose": 12901.95,
-      "change": -2555.89,
-      "changePercent": -19.81,
+      "price": 10325.33,
+      "previousClose": 12887.62,
+      "change": -2562.29,
+      "changePercent": -19.88,
       "currency": "CNY",
       "exchange": "SHZ",
-      "marketTime": "2026-12-29T03:33:22.000Z",
+      "marketTime": "2026-12-30T01:43:10.000Z",
       "history": [
         {
           "date": "2026-09-30",
@@ -31078,12 +31078,12 @@
           "volume": 1383400
         },
         {
-          "date": "2026-12-29",
-          "open": 10290.1201171875,
-          "high": 10388.2373046875,
-          "low": 10236.5615234375,
-          "close": 10346.05859375,
-          "volume": 376376849
+          "date": "2026-12-30",
+          "open": 10274.2216796875,
+          "high": 10339.71484375,
+          "low": 10272.7177734375,
+          "close": 10325.33203125,
+          "volume": 2774111466
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -31098,22 +31098,14 @@
       "region": "中国大陆",
       "linkNode": "wafer-foundry",
       "yahoo": "688981.SS",
-      "price": 110.11,
-      "previousClose": 117.51,
-      "change": -7.4,
-      "changePercent": -6.3,
+      "price": 108.43,
+      "previousClose": 111.99,
+      "change": -3.56,
+      "changePercent": -3.18,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:00.000Z",
+      "marketTime": "2026-12-30T01:43:09.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 117.7699966430664,
-          "high": 118.18000030517578,
-          "low": 111.29000091552734,
-          "close": 111.98999786376953,
-          "volume": 42874573
-        },
         {
           "date": "2026-10-08",
           "open": 112,
@@ -31582,9 +31574,17 @@
           "date": "2026-12-29",
           "open": 109.80000305175781,
           "high": 110.5999984741211,
-          "low": 108.11000061035156,
-          "close": 110.11000061035156,
-          "volume": 15218168
+          "low": 107.80000305175781,
+          "close": 108.27999877929688,
+          "volume": 27129445
+        },
+        {
+          "date": "2026-12-30",
+          "open": 107,
+          "high": 108.5999984741211,
+          "low": 106.87999725341797,
+          "close": 108.43000030517578,
+          "volume": 3603232
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -31599,22 +31599,14 @@
       "region": "中国大陆",
       "linkNode": "design",
       "yahoo": "688041.SS",
-      "price": 187.7,
-      "previousClose": 235.88,
-      "change": -48.18,
-      "changePercent": -20.43,
+      "price": 186.15,
+      "previousClose": 226.8,
+      "change": -40.65,
+      "changePercent": -17.92,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:00.000Z",
+      "marketTime": "2026-12-30T01:43:12.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 236.1999969482422,
-          "high": 238,
-          "low": 226.10000610351562,
-          "close": 226.8000030517578,
-          "volume": 17726916
-        },
         {
           "date": "2026-10-08",
           "open": 226.8000030517578,
@@ -32084,8 +32076,16 @@
           "open": 177,
           "high": 187.9499969482422,
           "low": 176.5500030517578,
-          "close": 187.6999969482422,
-          "volume": 12675991
+          "close": 184,
+          "volume": 21316021
+        },
+        {
+          "date": "2026-12-30",
+          "open": 181.5,
+          "high": 186.88999938964844,
+          "low": 181.25999450683594,
+          "close": 186.14999389648438,
+          "volume": 2374065
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -32100,22 +32100,14 @@
       "region": "中国大陆",
       "linkNode": "design",
       "yahoo": "688256.SS",
-      "price": 868,
-      "previousClose": 1046,
-      "change": -178,
-      "changePercent": -17.02,
+      "price": 842.19,
+      "previousClose": 1009.01,
+      "change": -166.82,
+      "changePercent": -16.53,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:02.000Z",
+      "marketTime": "2026-12-30T01:43:10.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 1044.0400390625,
-          "high": 1052,
-          "low": 998.7999877929688,
-          "close": 1009.010009765625,
-          "volume": 8588771
-        },
         {
           "date": "2026-10-08",
           "open": 1000,
@@ -32584,9 +32576,17 @@
           "date": "2026-12-29",
           "open": 839.97998046875,
           "high": 872,
-          "low": 839.97998046875,
-          "close": 868,
-          "volume": 4221585
+          "low": 836.780029296875,
+          "close": 841.469970703125,
+          "volume": 7214938
+        },
+        {
+          "date": "2026-12-30",
+          "open": 830,
+          "high": 846.2999877929688,
+          "low": 827,
+          "close": 842.1900024414062,
+          "volume": 781373
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -32601,22 +32601,14 @@
       "region": "中国大陆",
       "linkNode": "memory",
       "yahoo": "603986.SS",
-      "price": 200.93,
-      "previousClose": 367.57,
-      "change": -166.64,
-      "changePercent": -45.34,
+      "price": 195.75,
+      "previousClose": 353.9,
+      "change": -158.15,
+      "changePercent": -44.69,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:02.000Z",
+      "marketTime": "2026-12-30T01:43:11.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 369.75,
-          "high": 370,
-          "low": 351.2799987792969,
-          "close": 353.8999938964844,
-          "volume": 24237712
-        },
         {
           "date": "2026-10-08",
           "open": 352,
@@ -33086,8 +33078,16 @@
           "open": 198,
           "high": 202.17999267578125,
           "low": 196.67999267578125,
-          "close": 200.92999267578125,
-          "volume": 11895989
+          "close": 198.5,
+          "volume": 18122425
+        },
+        {
+          "date": "2026-12-30",
+          "open": 195,
+          "high": 196.1199951171875,
+          "low": 194.97999572753906,
+          "close": 195.75,
+          "volume": 2570619
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -33102,22 +33102,14 @@
       "region": "中国大陆",
       "linkNode": "design",
       "yahoo": "603501.SS",
-      "price": 75.44,
-      "previousClose": 80.36,
-      "change": -4.92,
-      "changePercent": -6.12,
+      "price": 73.3,
+      "previousClose": 82.21,
+      "change": -8.91,
+      "changePercent": -10.84,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:29:58.000Z",
+      "marketTime": "2026-12-30T01:43:09.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 80.9000015258789,
-          "high": 82.73999786376953,
-          "low": 80.45999908447266,
-          "close": 82.20999908447266,
-          "volume": 12892957
-        },
         {
           "date": "2026-10-08",
           "open": 81.62000274658203,
@@ -33586,9 +33578,17 @@
           "date": "2026-12-29",
           "open": 75.29000091552734,
           "high": 75.98999786376953,
-          "low": 74.5,
-          "close": 75.44000244140625,
-          "volume": 3339905
+          "low": 74.18000030517578,
+          "close": 74.41000366210938,
+          "volume": 6448779
+        },
+        {
+          "date": "2026-12-30",
+          "open": 74.22000122070312,
+          "high": 74.22000122070312,
+          "low": 73.05000305175781,
+          "close": 73.30000305175781,
+          "volume": 1081729
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -33603,22 +33603,14 @@
       "region": "中国大陆",
       "linkNode": "memory",
       "yahoo": "688008.SS",
-      "price": 137.84,
-      "previousClose": 212.6,
-      "change": -74.76,
-      "changePercent": -35.16,
+      "price": 134.9,
+      "previousClose": 202.31,
+      "change": -67.41,
+      "changePercent": -33.32,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:00.000Z",
+      "marketTime": "2026-12-30T01:43:12.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 212.99000549316406,
-          "high": 214.5,
-          "low": 201.3000030517578,
-          "close": 202.30999755859375,
-          "volume": 26524480
-        },
         {
           "date": "2026-10-08",
           "open": 203,
@@ -34088,8 +34080,16 @@
           "open": 133.8000030517578,
           "high": 138.89999389648438,
           "low": 133.1999969482422,
-          "close": 137.83999633789062,
-          "volume": 10007764
+          "close": 136.10000610351562,
+          "volume": 15854318
+        },
+        {
+          "date": "2026-12-30",
+          "open": 134.80999755859375,
+          "high": 135.39999389648438,
+          "low": 133.67999267578125,
+          "close": 134.89999389648438,
+          "volume": 1906174
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -34104,22 +34104,14 @@
       "region": "中国大陆",
       "linkNode": "equipment",
       "yahoo": "002371.SZ",
-      "price": 508.87,
-      "previousClose": 628.96,
-      "change": -120.09,
-      "changePercent": -19.09,
+      "price": 503.4,
+      "previousClose": 615.97,
+      "change": -112.57,
+      "changePercent": -18.28,
       "currency": "CNY",
       "exchange": "SHZ",
-      "marketTime": "2026-12-29T03:33:18.000Z",
+      "marketTime": "2026-12-30T01:43:12.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 635.010009765625,
-          "high": 641.6799926757812,
-          "low": 614.260009765625,
-          "close": 615.969970703125,
-          "volume": 5607417
-        },
         {
           "date": "2026-10-08",
           "open": 625.77001953125,
@@ -34586,11 +34578,19 @@
         },
         {
           "date": "2026-12-29",
-          "open": 505.17999267578125,
-          "high": 508.8699951171875,
+          "open": 495.44000244140625,
+          "high": 510.510009765625,
           "low": 494,
-          "close": 508.8699951171875,
-          "volume": 4366738
+          "close": 498.29998779296875,
+          "volume": 7390192
+        },
+        {
+          "date": "2026-12-30",
+          "open": 505.17999267578125,
+          "high": 505,
+          "low": 494,
+          "close": 503.3999938964844,
+          "volume": 923467
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -34605,22 +34605,14 @@
       "region": "中国大陆",
       "linkNode": "equipment",
       "yahoo": "688012.SS",
-      "price": 241.2,
-      "previousClose": 324.78,
-      "change": -83.58,
-      "changePercent": -25.73,
+      "price": 239.4,
+      "previousClose": 318.55,
+      "change": -79.15,
+      "changePercent": -24.85,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:29:57.000Z",
+      "marketTime": "2026-12-30T01:43:12.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 326.9800109863281,
-          "high": 333.55999755859375,
-          "low": 317.92999267578125,
-          "close": 318.54998779296875,
-          "volume": 11917414
-        },
         {
           "date": "2026-10-08",
           "open": 321.29998779296875,
@@ -35090,8 +35082,16 @@
           "open": 243.27000427246094,
           "high": 243.2899932861328,
           "low": 234.44000244140625,
-          "close": 241.1999969482422,
-          "volume": 8834840
+          "close": 237.2100067138672,
+          "volume": 13068330
+        },
+        {
+          "date": "2026-12-30",
+          "open": 238,
+          "high": 240.38999938964844,
+          "low": 235,
+          "close": 239.39999389648438,
+          "volume": 1617085
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -35106,22 +35106,14 @@
       "region": "中国大陆",
       "linkNode": "equipment",
       "yahoo": "688082.SS",
-      "price": 223.14,
-      "previousClose": 303.44,
-      "change": -80.3,
-      "changePercent": -26.46,
+      "price": 219.41,
+      "previousClose": 294.28,
+      "change": -74.87,
+      "changePercent": -25.44,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:29:55.000Z",
+      "marketTime": "2026-12-30T01:43:09.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 300.20001220703125,
-          "high": 303,
-          "low": 283,
-          "close": 294.2799987792969,
-          "volume": 6466969
-        },
         {
           "date": "2026-10-08",
           "open": 289.9599914550781,
@@ -35590,9 +35582,17 @@
           "date": "2026-12-29",
           "open": 225.94000244140625,
           "high": 227.27999877929688,
-          "low": 218.38999938964844,
-          "close": 223.13999938964844,
-          "volume": 1802224
+          "low": 217.6699981689453,
+          "close": 220,
+          "volume": 3018185
+        },
+        {
+          "date": "2026-12-30",
+          "open": 220,
+          "high": 221,
+          "low": 216.8300018310547,
+          "close": 219.41000366210938,
+          "volume": 306122
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -35607,22 +35607,14 @@
       "region": "中国大陆",
       "linkNode": "equipment",
       "yahoo": "688072.SS",
-      "price": 516.52,
-      "previousClose": 656.68,
-      "change": -140.16,
-      "changePercent": -21.34,
+      "price": 498.02,
+      "previousClose": 640,
+      "change": -141.98,
+      "changePercent": -22.18,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:01.000Z",
+      "marketTime": "2026-12-30T01:43:11.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 663,
-          "high": 675,
-          "low": 635.72998046875,
-          "close": 640,
-          "volume": 3387770
-        },
         {
           "date": "2026-10-08",
           "open": 640.4500122070312,
@@ -36091,9 +36083,17 @@
           "date": "2026-12-29",
           "open": 515,
           "high": 522.5,
-          "low": 504.2099914550781,
-          "close": 516.52001953125,
-          "volume": 2354805
+          "low": 498.70001220703125,
+          "close": 502.5199890136719,
+          "volume": 4220437
+        },
+        {
+          "date": "2026-12-30",
+          "open": 506.6600036621094,
+          "high": 506.6600036621094,
+          "low": 492.5,
+          "close": 498.0199890136719,
+          "volume": 473503
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -36108,22 +36108,14 @@
       "region": "中国大陆",
       "linkNode": "equipment",
       "yahoo": "688037.SS",
-      "price": 285.5,
-      "previousClose": 340.63,
-      "change": -55.13,
-      "changePercent": -16.18,
+      "price": 276.02,
+      "previousClose": 327.27,
+      "change": -51.25,
+      "changePercent": -15.66,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:01.000Z",
+      "marketTime": "2026-12-30T01:43:09.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 342.3800048828125,
-          "high": 347,
-          "low": 324.67999267578125,
-          "close": 327.2699890136719,
-          "volume": 2484270
-        },
         {
           "date": "2026-10-08",
           "open": 327.9599914550781,
@@ -36593,8 +36585,16 @@
           "open": 277.4700012207031,
           "high": 286.3299865722656,
           "low": 272.2200012207031,
-          "close": 285.5,
-          "volume": 2844831
+          "close": 278.3699951171875,
+          "volume": 4427463
+        },
+        {
+          "date": "2026-12-30",
+          "open": 275.70001220703125,
+          "high": 278.7300109863281,
+          "low": 271.3299865722656,
+          "close": 276.0199890136719,
+          "volume": 675530
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -36609,22 +36609,14 @@
       "region": "中国大陆",
       "linkNode": "packaging",
       "yahoo": "600584.SS",
-      "price": 49.16,
-      "previousClose": 65.7,
-      "change": -16.54,
-      "changePercent": -25.18,
+      "price": 48.36,
+      "previousClose": 64.28,
+      "change": -15.92,
+      "changePercent": -24.77,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:30:01.000Z",
+      "marketTime": "2026-12-30T01:43:13.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 66.22000122070312,
-          "high": 66.36000061035156,
-          "low": 64.01000213623047,
-          "close": 64.27999877929688,
-          "volume": 44722889
-        },
         {
           "date": "2026-10-08",
           "open": 64.5,
@@ -37094,8 +37086,16 @@
           "open": 48.40999984741211,
           "high": 49.5,
           "low": 48.099998474121094,
-          "close": 49.15999984741211,
-          "volume": 22692135
+          "close": 48.66999816894531,
+          "volume": 34721720
+        },
+        {
+          "date": "2026-12-30",
+          "open": 48.11000061035156,
+          "high": 48.47999954223633,
+          "low": 47.91999816894531,
+          "close": 48.36000061035156,
+          "volume": 3517711
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -37110,22 +37110,14 @@
       "region": "中国大陆",
       "linkNode": "packaging",
       "yahoo": "002156.SZ",
-      "price": 38.6,
-      "previousClose": 60.36,
-      "change": -21.76,
-      "changePercent": -36.05,
+      "price": 37.87,
+      "previousClose": 56.9,
+      "change": -19.03,
+      "changePercent": -33.44,
       "currency": "CNY",
       "exchange": "SHZ",
-      "marketTime": "2026-12-29T03:33:09.000Z",
+      "marketTime": "2026-12-30T01:43:12.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 60.27000045776367,
-          "high": 60.4900016784668,
-          "low": 56.779998779296875,
-          "close": 56.900001525878906,
-          "volume": 73500117
-        },
         {
           "date": "2026-10-08",
           "open": 57.709999084472656,
@@ -37592,11 +37584,19 @@
         },
         {
           "date": "2026-12-29",
-          "open": 39.08000183105469,
+          "open": 37.70000076293945,
           "high": 39.09000015258789,
           "low": 37.470001220703125,
-          "close": 38.599998474121094,
-          "volume": 25485046
+          "close": 38.27000045776367,
+          "volume": 37390827
+        },
+        {
+          "date": "2026-12-30",
+          "open": 39.08000183105469,
+          "high": 38.09000015258789,
+          "low": 37.650001525878906,
+          "close": 37.869998931884766,
+          "volume": 3327635
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -37611,22 +37611,14 @@
       "region": "中国大陆",
       "linkNode": "optical",
       "yahoo": "300308.SZ",
-      "price": 385.29,
-      "previousClose": 813.01,
-      "change": -427.72,
-      "changePercent": -52.61,
+      "price": 377.21,
+      "previousClose": 808.44,
+      "change": -431.23,
+      "changePercent": -53.34,
       "currency": "CNY",
       "exchange": "SHZ",
-      "marketTime": "2026-12-29T03:32:28.000Z",
+      "marketTime": "2026-12-30T01:43:10.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 821.989990234375,
-          "high": 831.5900268554688,
-          "low": 808,
-          "close": 808.4400024414062,
-          "volume": 15726337
-        },
         {
           "date": "2026-10-08",
           "open": 810,
@@ -38093,11 +38085,19 @@
         },
         {
           "date": "2026-12-29",
-          "open": 370.5,
+          "open": 376.3999938964844,
           "high": 393,
           "low": 373.6099853515625,
-          "close": 385.2900085449219,
-          "volume": 26379363
+          "close": 382.32000732421875,
+          "volume": 38137587
+        },
+        {
+          "date": "2026-12-30",
+          "open": 370.5,
+          "high": 378.79998779296875,
+          "low": 373.75,
+          "close": 377.2099914550781,
+          "volume": 4422019
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -38112,22 +38112,14 @@
       "region": "中国大陆",
       "linkNode": "optical",
       "yahoo": "300502.SZ",
-      "price": 163.92,
-      "previousClose": 392.91,
-      "change": -228.99,
-      "changePercent": -58.28,
+      "price": 158.62,
+      "previousClose": 389,
+      "change": -230.38,
+      "changePercent": -59.22,
       "currency": "CNY",
       "exchange": "SHZ",
-      "marketTime": "2026-12-29T03:32:58.000Z",
+      "marketTime": "2026-12-30T01:43:10.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 397.9800109863281,
-          "high": 403.989990234375,
-          "low": 387.010009765625,
-          "close": 389,
-          "volume": 24394752
-        },
         {
           "date": "2026-10-08",
           "open": 389.2099914550781,
@@ -38594,11 +38586,19 @@
         },
         {
           "date": "2026-12-29",
-          "open": 158.86000061035156,
+          "open": 159.3800048828125,
           "high": 165.7899932861328,
           "low": 158.1999969482422,
-          "close": 163.9199981689453,
-          "volume": 44041973
+          "close": 161,
+          "volume": 64552384
+        },
+        {
+          "date": "2026-12-30",
+          "open": 158.86000061035156,
+          "high": 159.89999389648438,
+          "low": 157.5500030517578,
+          "close": 158.6199951171875,
+          "volume": 7506788
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -38613,22 +38613,14 @@
       "region": "中国大陆",
       "linkNode": "module",
       "yahoo": "002463.SZ",
-      "price": 69.31,
-      "previousClose": 119.07,
-      "change": -49.76,
-      "changePercent": -41.79,
+      "price": 67.81,
+      "previousClose": 115.93,
+      "change": -48.12,
+      "changePercent": -41.51,
       "currency": "CNY",
       "exchange": "SHZ",
-      "marketTime": "2026-12-29T03:33:09.000Z",
+      "marketTime": "2026-12-30T01:43:12.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 119.66000366210938,
-          "high": 120.08000183105469,
-          "low": 114.5,
-          "close": 115.93000030517578,
-          "volume": 30382816
-        },
         {
           "date": "2026-10-08",
           "open": 117.5,
@@ -39095,11 +39087,19 @@
         },
         {
           "date": "2026-12-29",
-          "open": 67.36000061035156,
+          "open": 68.5199966430664,
           "high": 70.27999877929688,
           "low": 67.69000244140625,
-          "close": 69.30999755859375,
-          "volume": 29890740
+          "close": 68.58000183105469,
+          "volume": 43379197
+        },
+        {
+          "date": "2026-12-30",
+          "open": 67.36000061035156,
+          "high": 68.19999694824219,
+          "low": 67.5,
+          "close": 67.80999755859375,
+          "volume": 4571383
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -39114,22 +39114,14 @@
       "region": "中国大陆",
       "linkNode": "materials",
       "yahoo": "600703.SS",
-      "price": 7.1,
-      "previousClose": 11.41,
-      "change": -4.31,
-      "changePercent": -37.77,
+      "price": 7.05,
+      "previousClose": 11.48,
+      "change": -4.43,
+      "changePercent": -38.59,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:29:56.000Z",
+      "marketTime": "2026-12-30T01:43:01.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 11.489999771118164,
-          "high": 11.649999618530273,
-          "low": 11.399999618530273,
-          "close": 11.479999542236328,
-          "volume": 54897432
-        },
         {
           "date": "2026-10-08",
           "open": 12.100000381469727,
@@ -39599,8 +39591,16 @@
           "open": 7.079999923706055,
           "high": 7.179999828338623,
           "low": 6.940000057220459,
-          "close": 7.099999904632568,
-          "volume": 31837600
+          "close": 7.059999942779541,
+          "volume": 45897466
+        },
+        {
+          "date": "2026-12-30",
+          "open": 7,
+          "high": 7.090000152587891,
+          "low": 6.989999771118164,
+          "close": 7.050000190734863,
+          "volume": 4185900
         }
       ],
       "quoteSource": "Yahoo Finance chart",
@@ -39615,22 +39615,14 @@
       "region": "中国大陆",
       "linkNode": "wafer-foundry",
       "yahoo": "600460.SS",
-      "price": 21.37,
-      "previousClose": 31.84,
-      "change": -10.47,
-      "changePercent": -32.88,
+      "price": 21.16,
+      "previousClose": 30.75,
+      "change": -9.59,
+      "changePercent": -31.19,
       "currency": "CNY",
       "exchange": "SHH",
-      "marketTime": "2026-12-29T03:29:58.000Z",
+      "marketTime": "2026-12-30T01:43:12.000Z",
       "history": [
-        {
-          "date": "2026-09-30",
-          "open": 32.290000915527344,
-          "high": 32.29999923706055,
-          "low": 30.690000534057617,
-          "close": 30.75,
-          "volume": 42098771
-        },
         {
           "date": "2026-10-08",
           "open": 30.899999618530273,
@@ -40100,8 +40092,16 @@
           "open": 21.18000030517578,
           "high": 21.520000457763672,
           "low": 20.920000076293945,
-          "close": 21.3700008392334,
-          "volume": 15485515
+          "close": 21.280000686645508,
+          "volume": 22821603
+        },
+        {
+          "date": "2026-12-30",
+          "open": 21.1200008392334,
+          "high": 21.229999542236328,
+          "low": 21.040000915527344,
+          "close": 21.15999984741211,
+          "volume": 2042026
         }
       ],
       "quoteSource": "Yahoo Finance chart",
